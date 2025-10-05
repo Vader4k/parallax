@@ -22,5 +22,62 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "PP Neue Montreal";
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+@layer components {
+  img {
+    @apply absolute w-full h-full object-cover will-change-transform
+  }
+
+  .img {
+    @apply absolute inset-0 w-full h-full overflow-clip
+  }
+
+  h1 {
+    @apply text-[#dbcc0] font-mono text-[80px] font-medium tracking-[-10px] leading-[1rem]
+  }
+
+  p {
+    @apply uppercase text-[#dbcc0] text-[14px] font-medium font-sans
+  }
+
+  button {
+    @apply border-none outline-none uppercase text-[12px] font-semibold px-[0.7em] py-[0.3em] bg-white text-background rounded-[2em]
+  }
+
+  section {
+    @apply relative w-full h-screen overflow-hidden
+  }
+
+  .nav {
+    @apply absolute w-full flex top-1/2 left-1/2 -translate-y-1/2 -translate-x-1/2 justify-between items-center z-[2]
+  }
+
+  section.projects {
+    @apply w-full h-[125vh] flex gap-[10em]
+  }
+
+  .projects-brief {
+    @apply absolute w-[25%] top-[35%] left-[35%] -translate-[50%] z-[2]
+  }
+
+  .projects .col {
+    @apply relative
+  }
+
+  .col.projects-cover {
+    @apply flex-1 h-1/2
+  }
+
+  .col.projects-list {
+    @apply flex-[2] flex flex-col justify-center items-center gap-[2em]
+  }
+
+  .project {
+    @apply text-center flex flex-col gap-10
+  }
 }

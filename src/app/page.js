@@ -1,103 +1,128 @@
-import Image from "next/image";
+"use client";
+import ParallaxImage from "@/components/ParallaxImage";
 
-export default function Home() {
+const page = () => {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.js
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
-        </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
+      <div>
+        <section className="hero">
+          <div className="img">
+            <ParallaxImage src="/8.jpg" alt="image" />
+          </div>
+
+          <div className="nav">
+            <p>Tour</p>
+            <p>Updates</p>
+            <p>Contact</p>
+            <p>Merch</p>
+          </div>
+        </section>
+
+        <section className="projects">
+          <div className="img">
+            <ParallaxImage src="/7.jpg" alt="image" />
+          </div>
+
+          <div className="projects-brief">
+            <p className="leading-[1]">
+              Liam Hermsworth 2025 breakout track "sundown" clibed the global
+              charts, achieved multi-platinum status, and amassed over 1 billion
+              streams in its first year.
+            </p>
+          </div>
+
+          <div className="col projects-cover">
+            <div className="img">
+              <ParallaxImage src="/3.jpg" alt="image" />
+            </div>
+          </div>
+
+          <div className="col projects-list">
+            <div className="project">
+              <h1>Sunrise</h1>
+              <p>Apple Music / Spotify / Youtube</p>
+            </div>
+            <div className="project">
+              <h1>Echoes Within</h1>
+              <p>Apple Music / Spotify / Youtube</p>
+            </div>
+            <div className="project">
+              <h1>Fading Memories</h1>
+              <p>Apple Music / Spotify / Youtube</p>
+            </div>
+            <div className="project">
+              <h1>Shadows Edge</h1>
+              <p>Apple Music / Spotify / Youtube</p>
+            </div>
+          </div>
+        </section>
+
+        <section className="flex bg-[#68461f]">
+          <div className="flex-1 relative flex items-center justify-center flex-col">
+            <p className="mb-3 underline">Introduction</p>
+            <p className="max-w-sm mx-auto text-center leading-[1]">
+              Liam Hermsworth 2025 breakout track "sundown" clibed the global
+              charts, achieved multi-platinum status, and amassed over 1 billion
+              streams in its first year.
+            </p>
+          </div>
+          <div className="flex-1 relative bg-red-500">
+            <div className="portrait-container h-full">
+              <div className="img h-full">
+                <ParallaxImage src="/5.jpg" alt="image" />
+              </div>
+            </div>
+          </div>
+        </section>
+        <section className="banner">
+          <div className="img">
+            <ParallaxImage src="/10.jpg" alt="image" />
+          </div>
+
+          <div className="flex flex-col items-center h-full text-center w-full gap-8 justify-center relative">
+            <p>Be the</p>
+            <h1 className="uppercase">First to know</h1>
+            <p className="leading-[1.2] max-w-md mx-auto mt-4">
+              Want to hear the latest news on my upcoming music releases,
+              touring, and merch?
+            </p>
+            <button className="bg-white font-sans font-bold">
+              Join the newsletter
+            </button>
+          </div>
+        </section>
+        <section className="footer bg-[#68461f] relative flex p-6">
+          <div className="relative flex-[4] h-full w-full z-[2] flex flex-col justify-between">
+            <p>Instagram / Tiktok / Discord</p>
+
+            <div className="flex flex-col gap-14">
+              <p>Menu</p>
+              <h1>Tour</h1>
+              <h1>Updates</h1>
+              <h1>Merch</h1>
+              <h1>Contact</h1>
+            </div>
+
+            <p>&copy; Designed by Codegrid</p>
+          </div>
+          <div className="flex-[2] h-full w-full flex flex-col justify-between">
+            <p>
+              Join the newsletter
+              <br />
+              <button>Subscribe</button>
+            </p>
+
+            <div className="h-1/2 relative">
+              <div className="img">
+                <ParallaxImage src="/6.jpg" alt="image" />
+              </div>
+            </div>
+
+            <p>Spotify / Apple Music / Youtube</p>
+          </div>
+        </section>
+      </div>
   );
-}
+};
+
+export default page;
